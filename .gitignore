@@ -1,0 +1,25 @@
+# MIMIC-IV data and anything derived from it at patient level: never commit
+data/
+raw_mimic/
+*.parquet
+eval_split.json
+pin_split*.json
+*.pt
+*.npz
+*.pkl
+
+# Outputs written by the scripts (the paper's aggregate outputs are kept in results/)
+/*.json
+/*.png
+/*.pdf
+/*.txt
+!requirements.txt
+reviewer_followup/*.json
+reviewer_followup/smoke_*/
+logs/
+mortality_run/
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/

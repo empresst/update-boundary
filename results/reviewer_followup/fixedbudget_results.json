@@ -1,0 +1,1976 @@
+{
+ "smoke": false,
+ "seeds": [
+  42,
+  123,
+  7,
+  2024,
+  99
+ ],
+ "rates": [
+  "1e-4",
+  "3e-4",
+  "1e-3",
+  "3e-3"
+ ],
+ "budget_epochs": 4,
+ "budget_rule": "median kept epoch over all phase-A updates",
+ "batches_per_epoch": {
+  "2014 - 2016": 82,
+  "2017 - 2019": 100,
+  "2020 - 2022": 51
+ },
+ "phaseA": {
+  "1e-4": {
+   "lr": 0.0001,
+   "auroc": [
+    {
+     "era": "2014 - 2016",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.7985137241613012,
+     "sd": 0.00266939677475999
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.7999557212244437,
+     "sd": 0.0008685026524270783
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.76140466890167,
+     "sd": 0.0017919926146674904
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.7641735613446929,
+     "sd": 0.0033684996294148684
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.8171766597160925,
+     "sd": 0.0020523206440174924
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.8219862011914051,
+     "sd": 0.0014502576671182564
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.7890157472986682,
+     "sd": 0.0023406457121112104
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.7952125233836218,
+     "sd": 0.003598774468127612
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.7757545499931919,
+     "sd": 0.0032937842223573744
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.7722309098335968,
+     "sd": 0.002410246978364593
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.815473124197395,
+     "sd": 0.0017850273280816855
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.8231693267290406,
+     "sd": 0.002144601275873574
+    }
+   ],
+   "explanations": [
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "n": 2124,
+     "stability_physio": 0.9228275418281555,
+     "seed_agreement_physio": 0.977939248085022,
+     "stability_treat": 0.7914153933525085,
+     "seed_agreement_treat": 0.9460759162902832
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "n": 2124,
+     "stability_physio": 0.8098514676094055,
+     "seed_agreement_physio": 0.968401312828064,
+     "stability_treat": 0.867770791053772,
+     "seed_agreement_treat": 0.9782838821411133
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "B",
+     "n": 2044,
+     "stability_physio": 0.862249493598938,
+     "seed_agreement_physio": 0.9591827392578125,
+     "stability_treat": 0.8910776972770691,
+     "seed_agreement_treat": 0.9560915231704712
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "C",
+     "n": 2044,
+     "stability_physio": 0.8325033187866211,
+     "seed_agreement_physio": 0.9718014001846313,
+     "stability_treat": 0.9162449836730957,
+     "seed_agreement_treat": 0.9837946891784668
+    }
+   ],
+   "lengths": {
+    "B": [
+     {
+      "seed": 42,
+      "step": "2014 - 2016",
+      "epochs_run": 20,
+      "epoch_kept": 12,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 42,
+      "step": "2017 - 2019",
+      "epochs_run": 40,
+      "epoch_kept": 39,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 42,
+      "step": "2020 - 2022",
+      "epochs_run": 16,
+      "epoch_kept": 8,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 123,
+      "step": "2014 - 2016",
+      "epochs_run": 20,
+      "epoch_kept": 12,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 123,
+      "step": "2017 - 2019",
+      "epochs_run": 38,
+      "epoch_kept": 30,
+      "final_lr": 1.25e-05
+     },
+     {
+      "seed": 123,
+      "step": "2020 - 2022",
+      "epochs_run": 15,
+      "epoch_kept": 7,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 7,
+      "step": "2014 - 2016",
+      "epochs_run": 26,
+      "epoch_kept": 18,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 7,
+      "step": "2017 - 2019",
+      "epochs_run": 32,
+      "epoch_kept": 24,
+      "final_lr": 1.25e-05
+     },
+     {
+      "seed": 7,
+      "step": "2020 - 2022",
+      "epochs_run": 14,
+      "epoch_kept": 6,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 2024,
+      "step": "2014 - 2016",
+      "epochs_run": 30,
+      "epoch_kept": 22,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 2024,
+      "step": "2017 - 2019",
+      "epochs_run": 26,
+      "epoch_kept": 18,
+      "final_lr": 1.25e-05
+     },
+     {
+      "seed": 2024,
+      "step": "2020 - 2022",
+      "epochs_run": 17,
+      "epoch_kept": 9,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 99,
+      "step": "2014 - 2016",
+      "epochs_run": 21,
+      "epoch_kept": 13,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 99,
+      "step": "2017 - 2019",
+      "epochs_run": 10,
+      "epoch_kept": 2,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 99,
+      "step": "2020 - 2022",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 2.5e-05
+     }
+    ],
+    "C": [
+     {
+      "seed": 42,
+      "step": "2014 - 2016",
+      "epochs_run": 12,
+      "epoch_kept": 4,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 42,
+      "step": "2017 - 2019",
+      "epochs_run": 20,
+      "epoch_kept": 12,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 42,
+      "step": "2020 - 2022",
+      "epochs_run": 11,
+      "epoch_kept": 3,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 123,
+      "step": "2014 - 2016",
+      "epochs_run": 15,
+      "epoch_kept": 7,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 123,
+      "step": "2017 - 2019",
+      "epochs_run": 26,
+      "epoch_kept": 18,
+      "final_lr": 6.25e-06
+     },
+     {
+      "seed": 123,
+      "step": "2020 - 2022",
+      "epochs_run": 13,
+      "epoch_kept": 5,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 7,
+      "step": "2014 - 2016",
+      "epochs_run": 11,
+      "epoch_kept": 3,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 7,
+      "step": "2017 - 2019",
+      "epochs_run": 22,
+      "epoch_kept": 14,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 7,
+      "step": "2020 - 2022",
+      "epochs_run": 10,
+      "epoch_kept": 2,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 2024,
+      "step": "2014 - 2016",
+      "epochs_run": 15,
+      "epoch_kept": 7,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 2024,
+      "step": "2017 - 2019",
+      "epochs_run": 21,
+      "epoch_kept": 13,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 2024,
+      "step": "2020 - 2022",
+      "epochs_run": 10,
+      "epoch_kept": 2,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 99,
+      "step": "2014 - 2016",
+      "epochs_run": 13,
+      "epoch_kept": 5,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 99,
+      "step": "2017 - 2019",
+      "epochs_run": 20,
+      "epoch_kept": 12,
+      "final_lr": 2.5e-05
+     },
+     {
+      "seed": 99,
+      "step": "2020 - 2022",
+      "epochs_run": 10,
+      "epoch_kept": 2,
+      "final_lr": 2.5e-05
+     }
+    ]
+   },
+   "epoch_kept_median": {
+    "B": 12.0,
+    "C": 5.0
+   },
+   "epochs_run_median": {
+    "B": 20.0,
+    "C": 13.0
+   }
+  },
+  "3e-4": {
+   "lr": 0.0003,
+   "auroc": [
+    {
+     "era": "2014 - 2016",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.8012694002033209,
+     "sd": 0.001976781927810044
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.7995222711698482,
+     "sd": 0.0008658099157851023
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.7641205056438963,
+     "sd": 0.002872889373701771
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.7654663775515436,
+     "sd": 0.002602300601893422
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.8193325103512386,
+     "sd": 0.0012081817141027162
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.822259426982726,
+     "sd": 0.0016632989767127705
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.7918605219317432,
+     "sd": 0.003606348849415478
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.798696566679386,
+     "sd": 0.0029638546182524147
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.7770344483275088,
+     "sd": 0.0017940210502656738
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.771900826446281,
+     "sd": 0.0015899574470557686
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.8176613465419189,
+     "sd": 0.0051855950497797796
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.8241541001651074,
+     "sd": 0.0033114144586516136
+    }
+   ],
+   "explanations": [
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "n": 2124,
+     "stability_physio": 0.8821433186531067,
+     "seed_agreement_physio": 0.9668585062026978,
+     "stability_treat": 0.7134368419647217,
+     "seed_agreement_treat": 0.9062067270278931
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "n": 2124,
+     "stability_physio": 0.7929872274398804,
+     "seed_agreement_physio": 0.8897148966789246,
+     "stability_treat": 0.8282734155654907,
+     "seed_agreement_treat": 0.939300537109375
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "B",
+     "n": 2044,
+     "stability_physio": 0.7926293015480042,
+     "seed_agreement_physio": 0.9352591633796692,
+     "stability_treat": 0.8515917658805847,
+     "seed_agreement_treat": 0.9289612770080566
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "C",
+     "n": 2044,
+     "stability_physio": 0.8086255192756653,
+     "seed_agreement_physio": 0.9190508723258972,
+     "stability_treat": 0.9102988243103027,
+     "seed_agreement_treat": 0.9553472399711609
+    }
+   ],
+   "lengths": {
+    "B": [
+     {
+      "seed": 42,
+      "step": "2014 - 2016",
+      "epochs_run": 20,
+      "epoch_kept": 12,
+      "final_lr": 3.75e-05
+     },
+     {
+      "seed": 42,
+      "step": "2017 - 2019",
+      "epochs_run": 25,
+      "epoch_kept": 17,
+      "final_lr": 3.75e-05
+     },
+     {
+      "seed": 42,
+      "step": "2020 - 2022",
+      "epochs_run": 10,
+      "epoch_kept": 2,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 123,
+      "step": "2014 - 2016",
+      "epochs_run": 20,
+      "epoch_kept": 12,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 123,
+      "step": "2017 - 2019",
+      "epochs_run": 16,
+      "epoch_kept": 8,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 123,
+      "step": "2020 - 2022",
+      "epochs_run": 13,
+      "epoch_kept": 5,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 7,
+      "step": "2014 - 2016",
+      "epochs_run": 11,
+      "epoch_kept": 3,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 7,
+      "step": "2017 - 2019",
+      "epochs_run": 24,
+      "epoch_kept": 16,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 7,
+      "step": "2020 - 2022",
+      "epochs_run": 12,
+      "epoch_kept": 4,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 2024,
+      "step": "2014 - 2016",
+      "epochs_run": 17,
+      "epoch_kept": 9,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 2024,
+      "step": "2017 - 2019",
+      "epochs_run": 14,
+      "epoch_kept": 6,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 2024,
+      "step": "2020 - 2022",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 99,
+      "step": "2014 - 2016",
+      "epochs_run": 18,
+      "epoch_kept": 10,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 99,
+      "step": "2017 - 2019",
+      "epochs_run": 18,
+      "epoch_kept": 10,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 99,
+      "step": "2020 - 2022",
+      "epochs_run": 10,
+      "epoch_kept": 2,
+      "final_lr": 7.5e-05
+     }
+    ],
+    "C": [
+     {
+      "seed": 42,
+      "step": "2014 - 2016",
+      "epochs_run": 11,
+      "epoch_kept": 3,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 42,
+      "step": "2017 - 2019",
+      "epochs_run": 13,
+      "epoch_kept": 5,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 42,
+      "step": "2020 - 2022",
+      "epochs_run": 12,
+      "epoch_kept": 4,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 123,
+      "step": "2014 - 2016",
+      "epochs_run": 10,
+      "epoch_kept": 2,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 123,
+      "step": "2017 - 2019",
+      "epochs_run": 10,
+      "epoch_kept": 2,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 123,
+      "step": "2020 - 2022",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 7,
+      "step": "2014 - 2016",
+      "epochs_run": 11,
+      "epoch_kept": 3,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 7,
+      "step": "2017 - 2019",
+      "epochs_run": 12,
+      "epoch_kept": 4,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 7,
+      "step": "2020 - 2022",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 2024,
+      "step": "2014 - 2016",
+      "epochs_run": 10,
+      "epoch_kept": 2,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 2024,
+      "step": "2017 - 2019",
+      "epochs_run": 13,
+      "epoch_kept": 5,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 2024,
+      "step": "2020 - 2022",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 99,
+      "step": "2014 - 2016",
+      "epochs_run": 12,
+      "epoch_kept": 4,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 99,
+      "step": "2017 - 2019",
+      "epochs_run": 12,
+      "epoch_kept": 4,
+      "final_lr": 7.5e-05
+     },
+     {
+      "seed": 99,
+      "step": "2020 - 2022",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 7.5e-05
+     }
+    ]
+   },
+   "epoch_kept_median": {
+    "B": 8.0,
+    "C": 3.0
+   },
+   "epochs_run_median": {
+    "B": 16.0,
+    "C": 11.0
+   }
+  },
+  "1e-3": {
+   "lr": 0.001,
+   "auroc": [
+    {
+     "era": "2014 - 2016",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.8018622689107271,
+     "sd": 0.002490573232450031
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.7993287397868896,
+     "sd": 0.0024981352648102894
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.7622389505736168,
+     "sd": 0.004851257927746588
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.7721393493884496,
+     "sd": 0.0026300812019458696
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.8180375927986935,
+     "sd": 0.002762298049917311
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.8202154038368874,
+     "sd": 0.004575562971932433
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.7948169795340958,
+     "sd": 0.0037867732473496844
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.8003473805690247,
+     "sd": 0.004713051274160629
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.7734637712852208,
+     "sd": 0.005994152655134107
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.7727532667940238,
+     "sd": 0.003694748700033728
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.8097523390203634,
+     "sd": 0.004712836374268
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.8246222711429094,
+     "sd": 0.00675840410996592
+    }
+   ],
+   "explanations": [
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "n": 2124,
+     "stability_physio": 0.8193610906600952,
+     "seed_agreement_physio": 0.8874326944351196,
+     "stability_treat": 0.6227112412452698,
+     "seed_agreement_treat": 0.7860398292541504
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "n": 2124,
+     "stability_physio": 0.63581782579422,
+     "seed_agreement_physio": 0.7894219756126404,
+     "stability_treat": 0.686698317527771,
+     "seed_agreement_treat": 0.8544985055923462
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "B",
+     "n": 2044,
+     "stability_physio": 0.6025577187538147,
+     "seed_agreement_physio": 0.8228284120559692,
+     "stability_treat": 0.7496377229690552,
+     "seed_agreement_treat": 0.7997950911521912
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "C",
+     "n": 2044,
+     "stability_physio": 0.6642049551010132,
+     "seed_agreement_physio": 0.8034380078315735,
+     "stability_treat": 0.8464336395263672,
+     "seed_agreement_treat": 0.8710966110229492
+    }
+   ],
+   "lengths": {
+    "B": [
+     {
+      "seed": 42,
+      "step": "2014 - 2016",
+      "epochs_run": 11,
+      "epoch_kept": 3,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 42,
+      "step": "2017 - 2019",
+      "epochs_run": 12,
+      "epoch_kept": 4,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 42,
+      "step": "2020 - 2022",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 123,
+      "step": "2014 - 2016",
+      "epochs_run": 12,
+      "epoch_kept": 4,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 123,
+      "step": "2017 - 2019",
+      "epochs_run": 14,
+      "epoch_kept": 6,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 123,
+      "step": "2020 - 2022",
+      "epochs_run": 13,
+      "epoch_kept": 5,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 7,
+      "step": "2014 - 2016",
+      "epochs_run": 11,
+      "epoch_kept": 3,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 7,
+      "step": "2017 - 2019",
+      "epochs_run": 16,
+      "epoch_kept": 8,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 7,
+      "step": "2020 - 2022",
+      "epochs_run": 12,
+      "epoch_kept": 4,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 2024,
+      "step": "2014 - 2016",
+      "epochs_run": 11,
+      "epoch_kept": 3,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 2024,
+      "step": "2017 - 2019",
+      "epochs_run": 17,
+      "epoch_kept": 9,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 2024,
+      "step": "2020 - 2022",
+      "epochs_run": 12,
+      "epoch_kept": 4,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 99,
+      "step": "2014 - 2016",
+      "epochs_run": 12,
+      "epoch_kept": 4,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 99,
+      "step": "2017 - 2019",
+      "epochs_run": 16,
+      "epoch_kept": 8,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 99,
+      "step": "2020 - 2022",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00025
+     }
+    ],
+    "C": [
+     {
+      "seed": 42,
+      "step": "2014 - 2016",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 42,
+      "step": "2017 - 2019",
+      "epochs_run": 11,
+      "epoch_kept": 3,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 42,
+      "step": "2020 - 2022",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 123,
+      "step": "2014 - 2016",
+      "epochs_run": 10,
+      "epoch_kept": 2,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 123,
+      "step": "2017 - 2019",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 123,
+      "step": "2020 - 2022",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 7,
+      "step": "2014 - 2016",
+      "epochs_run": 10,
+      "epoch_kept": 2,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 7,
+      "step": "2017 - 2019",
+      "epochs_run": 11,
+      "epoch_kept": 3,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 7,
+      "step": "2020 - 2022",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 2024,
+      "step": "2014 - 2016",
+      "epochs_run": 10,
+      "epoch_kept": 2,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 2024,
+      "step": "2017 - 2019",
+      "epochs_run": 10,
+      "epoch_kept": 2,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 2024,
+      "step": "2020 - 2022",
+      "epochs_run": 10,
+      "epoch_kept": 2,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 99,
+      "step": "2014 - 2016",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 99,
+      "step": "2017 - 2019",
+      "epochs_run": 12,
+      "epoch_kept": 4,
+      "final_lr": 0.00025
+     },
+     {
+      "seed": 99,
+      "step": "2020 - 2022",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00025
+     }
+    ]
+   },
+   "epoch_kept_median": {
+    "B": 4.0,
+    "C": 2.0
+   },
+   "epochs_run_median": {
+    "B": 12.0,
+    "C": 10.0
+   }
+  },
+  "3e-3": {
+   "lr": 0.003,
+   "auroc": [
+    {
+     "era": "2014 - 2016",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.7999173914680522,
+     "sd": 0.0022730691889772644
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.7896913287397869,
+     "sd": 0.009672768852837023
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.7593331898010025,
+     "sd": 0.010529178126178903
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.7426055218938066,
+     "sd": 0.024379971131188054
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.8166022246101494,
+     "sd": 0.0023511160148091898
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.8140723541978483,
+     "sd": 0.005590050723220619
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.7956468072631158,
+     "sd": 0.007801150580020778
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.7712725809003509,
+     "sd": 0.0415354322793114
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.7769552283145529,
+     "sd": 0.005361489506531184
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.7636734980174367,
+     "sd": 0.01840753212440181
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.8112874701889561,
+     "sd": 0.008035838400777581
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.8047565584296459,
+     "sd": 0.012214010186210909
+    }
+   ],
+   "explanations": [
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "n": 2124,
+     "stability_physio": 0.6919454336166382,
+     "seed_agreement_physio": 0.8133524060249329,
+     "stability_treat": 0.42050665616989136,
+     "seed_agreement_treat": 0.6733072400093079
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "n": 2124,
+     "stability_physio": 0.43769845366477966,
+     "seed_agreement_physio": 0.5379598140716553,
+     "stability_treat": 0.5364474058151245,
+     "seed_agreement_treat": 0.7071794271469116
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "B",
+     "n": 2044,
+     "stability_physio": 0.6232940554618835,
+     "seed_agreement_physio": 0.7509387731552124,
+     "stability_treat": 0.6960164308547974,
+     "seed_agreement_treat": 0.7380169630050659
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "C",
+     "n": 2044,
+     "stability_physio": 0.46375054121017456,
+     "seed_agreement_physio": 0.4654909074306488,
+     "stability_treat": 0.7445276379585266,
+     "seed_agreement_treat": 0.7485948801040649
+    }
+   ],
+   "lengths": {
+    "B": [
+     {
+      "seed": 42,
+      "step": "2014 - 2016",
+      "epochs_run": 15,
+      "epoch_kept": 7,
+      "final_lr": 0.000375
+     },
+     {
+      "seed": 42,
+      "step": "2017 - 2019",
+      "epochs_run": 13,
+      "epoch_kept": 5,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 42,
+      "step": "2020 - 2022",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 123,
+      "step": "2014 - 2016",
+      "epochs_run": 17,
+      "epoch_kept": 9,
+      "final_lr": 0.000375
+     },
+     {
+      "seed": 123,
+      "step": "2017 - 2019",
+      "epochs_run": 12,
+      "epoch_kept": 4,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 123,
+      "step": "2020 - 2022",
+      "epochs_run": 11,
+      "epoch_kept": 3,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 7,
+      "step": "2014 - 2016",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 7,
+      "step": "2017 - 2019",
+      "epochs_run": 17,
+      "epoch_kept": 9,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 7,
+      "step": "2020 - 2022",
+      "epochs_run": 11,
+      "epoch_kept": 3,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 2024,
+      "step": "2014 - 2016",
+      "epochs_run": 17,
+      "epoch_kept": 9,
+      "final_lr": 0.000375
+     },
+     {
+      "seed": 2024,
+      "step": "2017 - 2019",
+      "epochs_run": 12,
+      "epoch_kept": 4,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 2024,
+      "step": "2020 - 2022",
+      "epochs_run": 10,
+      "epoch_kept": 2,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 99,
+      "step": "2014 - 2016",
+      "epochs_run": 15,
+      "epoch_kept": 7,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 99,
+      "step": "2017 - 2019",
+      "epochs_run": 12,
+      "epoch_kept": 4,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 99,
+      "step": "2020 - 2022",
+      "epochs_run": 11,
+      "epoch_kept": 3,
+      "final_lr": 0.00075
+     }
+    ],
+    "C": [
+     {
+      "seed": 42,
+      "step": "2014 - 2016",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 42,
+      "step": "2017 - 2019",
+      "epochs_run": 11,
+      "epoch_kept": 3,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 42,
+      "step": "2020 - 2022",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 123,
+      "step": "2014 - 2016",
+      "epochs_run": 10,
+      "epoch_kept": 2,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 123,
+      "step": "2017 - 2019",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 123,
+      "step": "2020 - 2022",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 7,
+      "step": "2014 - 2016",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 7,
+      "step": "2017 - 2019",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 7,
+      "step": "2020 - 2022",
+      "epochs_run": 10,
+      "epoch_kept": 2,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 2024,
+      "step": "2014 - 2016",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 2024,
+      "step": "2017 - 2019",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 2024,
+      "step": "2020 - 2022",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 99,
+      "step": "2014 - 2016",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 99,
+      "step": "2017 - 2019",
+      "epochs_run": 10,
+      "epoch_kept": 2,
+      "final_lr": 0.00075
+     },
+     {
+      "seed": 99,
+      "step": "2020 - 2022",
+      "epochs_run": 9,
+      "epoch_kept": 1,
+      "final_lr": 0.00075
+     }
+    ]
+   },
+   "epoch_kept_median": {
+    "B": 4.0,
+    "C": 1.0
+   },
+   "epochs_run_median": {
+    "B": 12.0,
+    "C": 9.0
+   }
+  }
+ },
+ "phaseB": {
+  "1e-4": {
+   "lr": 0.0001,
+   "auroc": [
+    {
+     "era": "2014 - 2016",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.7937081968447607,
+     "sd": 0.0006010093703579042
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.7975338679920176,
+     "sd": 0.0006683358919621972
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.7535808753421709,
+     "sd": 0.0015913042676001673
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.759381888270333,
+     "sd": 0.0017239070750667892
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.811496324297587,
+     "sd": 0.0010362604064568283
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.8182382213352778,
+     "sd": 0.0012112713431218177
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.7789670721378912,
+     "sd": 0.0019687524094251546
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.791842257112809,
+     "sd": 0.001927570766638118
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.7684291744201878,
+     "sd": 0.0015090133313664439
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.7701802667898978,
+     "sd": 0.002562332755459062
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.8091784993579161,
+     "sd": 0.00028639291826439427
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.8170376077783892,
+     "sd": 0.001335357347788866
+    }
+   ],
+   "explanations": [
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "n": 2124,
+     "stability_physio": 0.9638814926147461,
+     "seed_agreement_physio": 0.9967371225357056,
+     "stability_treat": 0.8892207145690918,
+     "seed_agreement_treat": 0.9867726564407349
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "n": 2124,
+     "stability_physio": 0.8938248753547668,
+     "seed_agreement_physio": 0.9839007258415222,
+     "stability_treat": 0.8875083923339844,
+     "seed_agreement_treat": 0.9861356019973755
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "B",
+     "n": 2044,
+     "stability_physio": 0.9543358087539673,
+     "seed_agreement_physio": 0.9931462407112122,
+     "stability_treat": 0.9478937983512878,
+     "seed_agreement_treat": 0.9888381958007812
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "C",
+     "n": 2044,
+     "stability_physio": 0.8905428647994995,
+     "seed_agreement_physio": 0.9851922988891602,
+     "stability_treat": 0.9518049955368042,
+     "seed_agreement_treat": 0.9883185625076294
+    }
+   ],
+   "epochs": 4
+  },
+  "3e-4": {
+   "lr": 0.0003,
+   "auroc": [
+    {
+     "era": "2014 - 2016",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.7974681275650439,
+     "sd": 0.0011831353220802076
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.7992859670921344,
+     "sd": 0.0009348024364032085
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.7618926788259055,
+     "sd": 0.0008903608055259561
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.7702510021632374,
+     "sd": 0.001569014382012862
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.816804718714954,
+     "sd": 0.0014979280060197083
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.821313583895136,
+     "sd": 0.001242843441010972
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.7890020196003611,
+     "sd": 0.002028136733604909
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.8014060420486381,
+     "sd": 0.001055620411455702
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.7739300140698043,
+     "sd": 0.001964117504966005
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.7703774916138191,
+     "sd": 0.0019802101902906227
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.8115956705191707,
+     "sd": 0.0013449503895364959
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.8240880572372042,
+     "sd": 0.0024039126240871147
+    }
+   ],
+   "explanations": [
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "n": 2124,
+     "stability_physio": 0.9109856486320496,
+     "seed_agreement_physio": 0.9863530397415161,
+     "stability_treat": 0.7666829824447632,
+     "seed_agreement_treat": 0.9582794308662415
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "n": 2124,
+     "stability_physio": 0.7420696020126343,
+     "seed_agreement_physio": 0.9428015947341919,
+     "stability_treat": 0.7759717702865601,
+     "seed_agreement_treat": 0.9552776217460632
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "B",
+     "n": 2044,
+     "stability_physio": 0.8624676465988159,
+     "seed_agreement_physio": 0.9750972986221313,
+     "stability_treat": 0.8818594217300415,
+     "seed_agreement_treat": 0.9600224494934082
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "C",
+     "n": 2044,
+     "stability_physio": 0.7248685359954834,
+     "seed_agreement_physio": 0.9512029886245728,
+     "stability_treat": 0.8927768468856812,
+     "seed_agreement_treat": 0.9596328735351562
+    }
+   ],
+   "epochs": 4
+  },
+  "1e-3": {
+   "lr": 0.001,
+   "auroc": [
+    {
+     "era": "2014 - 2016",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.8004169584698217,
+     "sd": 0.001990810950237639
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.7934714409428065,
+     "sd": 0.006467044814842667
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.7620182696152308,
+     "sd": 0.0022482706752409037
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.7682438563036325,
+     "sd": 0.006736923107822473
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.8161338603830066,
+     "sd": 0.0017073554100535504
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.8078650224081393,
+     "sd": 0.004473104898050805
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.7922668850689176,
+     "sd": 0.0037009018656853957
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.7788674881569518,
+     "sd": 0.0049004689634648425
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.775024240498756,
+     "sd": 0.0021745014312030144
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.7598767138548375,
+     "sd": 0.011759438917021161
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.8097626123647037,
+     "sd": 0.0029942230295524155
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.8117937993028802,
+     "sd": 0.0058279194495809
+    }
+   ],
+   "explanations": [
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "n": 2124,
+     "stability_physio": 0.8088287115097046,
+     "seed_agreement_physio": 0.9312178492546082,
+     "stability_treat": 0.6291170716285706,
+     "seed_agreement_treat": 0.837009608745575
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "n": 2124,
+     "stability_physio": 0.5134772062301636,
+     "seed_agreement_physio": 0.7902380228042603,
+     "stability_treat": 0.6098904013633728,
+     "seed_agreement_treat": 0.8303297162055969
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "B",
+     "n": 2044,
+     "stability_physio": 0.6474503874778748,
+     "seed_agreement_physio": 0.8980653882026672,
+     "stability_treat": 0.7843109965324402,
+     "seed_agreement_treat": 0.8544168472290039
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "C",
+     "n": 2044,
+     "stability_physio": 0.5460544228553772,
+     "seed_agreement_physio": 0.7887342572212219,
+     "stability_treat": 0.8060703277587891,
+     "seed_agreement_treat": 0.8700645565986633
+    }
+   ],
+   "epochs": 4
+  },
+  "3e-3": {
+   "lr": 0.003,
+   "auroc": [
+    {
+     "era": "2014 - 2016",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.7980945065702774,
+     "sd": 0.0021591413971326434
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.7779539892315223,
+     "sd": 0.005989230430592571
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.759822737571638,
+     "sd": 0.005505999854658079
+    },
+    {
+     "era": "2014 - 2016",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.736177323942218,
+     "sd": 0.010832335760262162
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.8105851807788907,
+     "sd": 0.003968304010531507
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.7962078861299801,
+     "sd": 0.007815667887639991
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.7888937103874468,
+     "sd": 0.004052613984740173
+    },
+    {
+     "era": "2017 - 2019",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.7631118132660755,
+     "sd": 0.008055223906070315
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "mean": 0.7699401311256256,
+     "sd": 0.006715811726308538
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "mean": 0.7537908014012041,
+     "sd": 0.009847215193486265
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "B",
+     "mean": 0.8099020363236104,
+     "sd": 0.007014162611819189
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "C",
+     "mean": 0.8071502476609798,
+     "sd": 0.017912728725552895
+    }
+   ],
+   "explanations": [
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "B",
+     "n": 2124,
+     "stability_physio": 0.654598593711853,
+     "seed_agreement_physio": 0.8225143551826477,
+     "stability_treat": 0.48670387268066406,
+     "seed_agreement_treat": 0.6709649562835693
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_vasopressor",
+     "arm": "C",
+     "n": 2124,
+     "stability_physio": 0.25674471259117126,
+     "seed_agreement_physio": 0.5191696882247925,
+     "stability_treat": 0.33090829849243164,
+     "seed_agreement_treat": 0.6468961834907532
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "B",
+     "n": 2044,
+     "stability_physio": 0.5030449032783508,
+     "seed_agreement_physio": 0.7599888443946838,
+     "stability_treat": 0.6731286644935608,
+     "seed_agreement_treat": 0.7207126021385193
+    },
+    {
+     "era": "2020 - 2022",
+     "label": "label_intubation",
+     "arm": "C",
+     "n": 2044,
+     "stability_physio": 0.2267683446407318,
+     "seed_agreement_physio": 0.41612547636032104,
+     "stability_treat": 0.7184339165687561,
+     "seed_agreement_treat": 0.7753276228904724
+    }
+   ],
+   "epochs": 4
+  }
+ },
+ "minutes": 11.1
+}

@@ -1,0 +1,346 @@
+{
+ "smoke": false,
+ "seeds": [
+  42,
+  123,
+  7,
+  2024,
+  99
+ ],
+ "rates_run": [
+  "1e-4",
+  "3e-4",
+  "1e-3",
+  "3e-3"
+ ],
+ "paper_rates_not_run": [],
+ "selection_rule": "per arm, the rate with the highest selection-split incident AUROC (mean over labels) after the last update, averaged over seeds; same rule and same candidate rates for both models",
+ "candidate_rates": {
+  "B": [
+   "1e-4",
+   "3e-4",
+   "1e-3",
+   "3e-3"
+  ],
+  "C": [
+   "1e-4",
+   "3e-4",
+   "1e-3",
+   "3e-3"
+  ]
+ },
+ "scorefusion_selection": {
+  "B": {
+   "1e-3": 0.7769364936610096,
+   "1e-4": 0.788652852445326,
+   "3e-3": 0.7678537635790101,
+   "3e-4": 0.7751094250409194
+  },
+  "C": {
+   "1e-3": 0.7888983519829337,
+   "1e-4": 0.804531461413997,
+   "3e-3": 0.7636918814348481,
+   "3e-4": 0.7985636395026237
+  }
+ },
+ "paper_selection": {
+  "B": {
+   "1e-4": 0.801971,
+   "3e-4": 0.8028226,
+   "1e-3": 0.7796730000000001,
+   "3e-3": 0.7755888000000001
+  },
+  "C": {
+   "1e-4": 0.8164416000000001,
+   "3e-4": 0.8066409999999999,
+   "1e-3": 0.7928464000000001,
+   "3e-3": 0.7609652
+  }
+ },
+ "scorefusion_best": {
+  "B": "1e-4",
+  "C": "1e-4"
+ },
+ "paper_best": {
+  "B": "3e-4",
+  "C": "1e-4"
+ },
+ "source_only": [
+  {
+   "era": "2014 - 2016",
+   "label": "label_vasopressor",
+   "scorefusion": 0.7938265747957378,
+   "paper": 0.7880349410745886
+  },
+  {
+   "era": "2014 - 2016",
+   "label": "label_intubation",
+   "scorefusion": 0.7409536185525789,
+   "paper": 0.7447623514696685
+  },
+  {
+   "era": "2017 - 2019",
+   "label": "label_vasopressor",
+   "scorefusion": 0.7995921334851374,
+   "paper": 0.7991188121767236
+  },
+  {
+   "era": "2017 - 2019",
+   "label": "label_intubation",
+   "scorefusion": 0.7755300287583646,
+   "paper": 0.7704484536562212
+  },
+  {
+   "era": "2020 - 2022",
+   "label": "label_vasopressor",
+   "scorefusion": 0.759612647144985,
+   "paper": 0.7606936702384439
+  },
+  {
+   "era": "2020 - 2022",
+   "label": "label_intubation",
+   "scorefusion": 0.8084681709778023,
+   "paper": 0.799053384700055
+  }
+ ],
+ "tuned_vs_tuned": [
+  {
+   "era": "2014 - 2016",
+   "label": "label_vasopressor",
+   "arm": "B",
+   "scorefusion_rate": "1e-4",
+   "scorefusion": {
+    "mean": 0.7986026582326142,
+    "sd": 0.0007373554962122657
+   },
+   "paper_rate": "3e-4",
+   "paper": {
+    "mean": 0.8013236944162052,
+    "sd": 0.0017744319215749075
+   },
+   "diff": -0.0027210361835909858
+  },
+  {
+   "era": "2014 - 2016",
+   "label": "label_vasopressor",
+   "arm": "C",
+   "scorefusion_rate": "1e-4",
+   "scorefusion": {
+    "mean": 0.8029336194886856,
+    "sd": 0.0008286154737681411
+   },
+   "paper_rate": "1e-4",
+   "paper": {
+    "mean": 0.7996338717572198,
+    "sd": 0.0007572564308939361
+   },
+   "diff": 0.0032997477314657964
+  },
+  {
+   "era": "2014 - 2016",
+   "label": "label_intubation",
+   "arm": "B",
+   "scorefusion_rate": "1e-4",
+   "scorefusion": {
+    "mean": 0.7573803811808609,
+    "sd": 0.0024930276998642352
+   },
+   "paper_rate": "3e-4",
+   "paper": {
+    "mean": 0.7643757881462798,
+    "sd": 0.002497839121706786
+   },
+   "diff": -0.006995406965418893
+  },
+  {
+   "era": "2014 - 2016",
+   "label": "label_intubation",
+   "arm": "C",
+   "scorefusion_rate": "1e-4",
+   "scorefusion": {
+    "mean": 0.7602624334881433,
+    "sd": 0.0019453090217974622
+   },
+   "paper_rate": "1e-4",
+   "paper": {
+    "mean": 0.7639451911543075,
+    "sd": 0.00333053809979141
+   },
+   "diff": -0.003682757666164216
+  },
+  {
+   "era": "2017 - 2019",
+   "label": "label_vasopressor",
+   "arm": "B",
+   "scorefusion_rate": "1e-4",
+   "scorefusion": {
+    "mean": 0.811476922388098,
+    "sd": 0.0011715707554048594
+   },
+   "paper_rate": "3e-4",
+   "paper": {
+    "mean": 0.8195231181213835,
+    "sd": 0.0009010606296668747
+   },
+   "diff": -0.008046195733285466
+  },
+  {
+   "era": "2017 - 2019",
+   "label": "label_vasopressor",
+   "arm": "C",
+   "scorefusion_rate": "1e-4",
+   "scorefusion": {
+    "mean": 0.8219230916836165,
+    "sd": 0.001585795398406945
+   },
+   "paper_rate": "1e-4",
+   "paper": {
+    "mean": 0.8223282931010221,
+    "sd": 0.0010876747340857846
+   },
+   "diff": -0.00040520141740552074
+  },
+  {
+   "era": "2017 - 2019",
+   "label": "label_intubation",
+   "arm": "B",
+   "scorefusion_rate": "1e-4",
+   "scorefusion": {
+    "mean": 0.7917203365380141,
+    "sd": 0.0034442869546311076
+   },
+   "paper_rate": "3e-4",
+   "paper": {
+    "mean": 0.7911274861094307,
+    "sd": 0.0032545281505157743
+   },
+   "diff": 0.0005928504285833691
+  },
+  {
+   "era": "2017 - 2019",
+   "label": "label_intubation",
+   "arm": "C",
+   "scorefusion_rate": "1e-4",
+   "scorefusion": {
+    "mean": 0.7979364244697387,
+    "sd": 0.0029476808454436867
+   },
+   "paper_rate": "1e-4",
+   "paper": {
+    "mean": 0.7952658054668814,
+    "sd": 0.003622431310383039
+   },
+   "diff": 0.002670619002857255
+  },
+  {
+   "era": "2020 - 2022",
+   "label": "label_vasopressor",
+   "arm": "B",
+   "scorefusion_rate": "1e-4",
+   "scorefusion": {
+    "mean": 0.7658644265007447,
+    "sd": 0.0010062824314475158
+   },
+   "paper_rate": "3e-4",
+   "paper": {
+    "mean": 0.7766565028490322,
+    "sd": 0.00200072299425067
+   },
+   "diff": -0.010792076348287494
+  },
+  {
+   "era": "2020 - 2022",
+   "label": "label_vasopressor",
+   "arm": "C",
+   "scorefusion_rate": "1e-4",
+   "scorefusion": {
+    "mean": 0.7735207106695329,
+    "sd": 0.002110869712678861
+   },
+   "paper_rate": "1e-4",
+   "paper": {
+    "mean": 0.7720105791725634,
+    "sd": 0.00254854583650241
+   },
+   "diff": 0.0015101314969694357
+  },
+  {
+   "era": "2020 - 2022",
+   "label": "label_intubation",
+   "arm": "B",
+   "scorefusion_rate": "1e-4",
+   "scorefusion": {
+    "mean": 0.8193256283250779,
+    "sd": 0.000945485467964794
+   },
+   "paper_rate": "3e-4",
+   "paper": {
+    "mean": 0.8178917629792698,
+    "sd": 0.005239784324190666
+   },
+   "diff": 0.0014338653458081385
+  },
+  {
+   "era": "2020 - 2022",
+   "label": "label_intubation",
+   "arm": "C",
+   "scorefusion_rate": "1e-4",
+   "scorefusion": {
+    "mean": 0.8348574573472757,
+    "sd": 0.0024856539374233607
+   },
+   "paper_rate": "1e-4",
+   "paper": {
+    "mean": 0.823411484131352,
+    "sd": 0.0021204997675437036
+   },
+   "diff": 0.011445973215923666
+  }
+ ],
+ "explanations_at_best": [
+  {
+   "era": "2020 - 2022",
+   "label": "label_vasopressor",
+   "arm": "B",
+   "lr": 0.0001,
+   "n": 2124,
+   "stability_physio": 1.0,
+   "seed_agreement_physio": 1.0,
+   "stability_treat": 0.801941990852356,
+   "seed_agreement_treat": 0.9470535516738892
+  },
+  {
+   "era": "2020 - 2022",
+   "label": "label_intubation",
+   "arm": "B",
+   "lr": 0.0001,
+   "n": 2044,
+   "stability_physio": 1.0,
+   "seed_agreement_physio": 1.0,
+   "stability_treat": 0.8862884640693665,
+   "seed_agreement_treat": 0.9620558619499207
+  },
+  {
+   "era": "2020 - 2022",
+   "label": "label_vasopressor",
+   "arm": "C",
+   "lr": 0.0001,
+   "n": 2124,
+   "stability_physio": 0.8540775179862976,
+   "seed_agreement_physio": 0.9759756326675415,
+   "stability_treat": 0.8919810056686401,
+   "seed_agreement_treat": 0.9759222865104675
+  },
+  {
+   "era": "2020 - 2022",
+   "label": "label_intubation",
+   "arm": "C",
+   "lr": 0.0001,
+   "n": 2044,
+   "stability_physio": 0.8733730316162109,
+   "seed_agreement_physio": 0.9752267599105835,
+   "stability_treat": 0.9422666430473328,
+   "seed_agreement_treat": 0.9831929206848145
+  }
+ ]
+}
