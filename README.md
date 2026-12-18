@@ -9,8 +9,8 @@ Code for the paper
 A two-stream ICU model (LSTM physiology encoder, treatment MLP, nonlinear fusion head) is updated
 sequentially over three MIMIC-IV eras, either with the physiology encoder frozen (B, bounded) or
 fully fine-tuned (C). The code measures how Integrated-Gradients attributions agree with the source
-model and between seeds of the same update, across five shared learning rates, a fixed training
-length, a modular tree model and an additive score-fusion model.
+model and between seeds of the same update, across four shared learning rates (plus 10^-2 to check the top of the range), a fixed
+training length, a modular tree model and an additive score-fusion model.
 
 **No patient-level data are in this repository** (MIMIC-IV is available only to credentialed users;
 see [Data](#data)). `results/` holds the paper's aggregate outputs (means, Spearman correlations,
